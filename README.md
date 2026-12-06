@@ -1,4 +1,4 @@
-# Hi, I'm Pankaj Prasad 👋
+# Hi, I'm Pankaj Prasad 
 
 **B.Tech, Artificial Intelligence & Data Science** — Arya College of Engineering, Jaipur (expected 2029)
 
